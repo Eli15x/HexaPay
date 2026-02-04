@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: hexapay-postgres
+    environment:
+      POSTGRES_DB: hexapay
+      POSTGRES_USER: hexapay
+      POSTGRES_PASSWORD: hexapay
+    ports:
+      - "5432:5432"
+    volumes:
+      - hexapay_pgdata:/var/lib/postgresql/data
+
+volumes:
+  hexapay_pgdata:
